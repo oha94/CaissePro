@@ -1,0 +1,8 @@
+[90m= [39m[34;4mApp\Models\Role[39;24m {#6684
+    [34mid[39m: [35m2[39m,
+    [34mname[39m: "[32mManager[39m",
+    [34mdescription[39m: "[32mGérant du restaurant[39m",
+    [34mcreated_at[39m: "[32m2026-01-27 16:40:45[39m",
+    [34mupdated_at[39m: "[32m2026-01-27 16:40:45[39m",
+  }
+

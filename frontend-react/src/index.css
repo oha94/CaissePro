@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --color-brand-50: #f5f3ff;
+  --color-brand-100: #ede9fe;
+  --color-brand-200: #ddd6fe;
+  --color-brand-300: #c4b5fd;
+  --color-brand-400: #a78bfa;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+}
+
+/* Re-applying global styles using v4 safe approach */
+body {
+  background-color: #f8fafc;
+  /* slate-50 equivalent */
+  color: #1e293b;
+  /* slate-800 equivalent */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Soft Styling Utilities */
+.soft-card {
+  @apply bg-white rounded-[2rem] border border-slate-100 shadow-sm transition-all duration-300;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.soft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.soft-input {
+  @apply w-full px-5 py-4 rounded-2xl bg-slate-50 border-none outline-none focus:bg-white transition-all text-slate-700 placeholder:text-slate-400 font-medium;
+  /* Ring utilities in v4 might need standard CSS if not picked up immediately, checking basic apply first */
+  outline: 2px solid transparent;
+}
+
+.soft-input:focus {
+  outline: 2px solid var(--color-brand-200);
+}
+
+.soft-button {
+  @apply px-6 py-3 rounded-2xl font-bold transition-all duration-200 active:scale-95 cursor-pointer;
+}
+
+.soft-button-primary {
+  @apply bg-brand-500 text-white hover:bg-brand-600;
+  box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.3);
+}
+
+.soft-button-primary:hover {
+  box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.4);
+}
+
+.soft-button-secondary {
+  @apply bg-white text-slate-600 hover:bg-slate-50 border border-slate-100;
+}
